@@ -1,4 +1,4 @@
-const CACHE='impromptu-v2-connect';
+const CACHE='impromptu-v3-moments';
 const ASSETS=['./index.html','./manifest.json','./icon.png'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
