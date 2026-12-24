@@ -1,4 +1,4 @@
-const CACHE='impromptu-v4-small-wins';
+const CACHE='impromptu-v5-perspective';
 const ASSETS=['./index.html','./manifest.json','./icon.png'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
